@@ -4,9 +4,6 @@
 
 local wk = require("which-key")
 
--- (optional) Override telescope find_files to make dynamic based on if connected to host
-local builtin = require("telescope.builtin")
-
 vim.keymap.set("n", "<leader>ff", function()
   builtin.find_files()
 end, { desc = "Find Files (Root Dir)" })
